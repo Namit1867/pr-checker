@@ -5,7 +5,7 @@ An AI agent that reviews pull requests for code quality, security issues, perfor
 ## Run
 
 ```bash
-npx @open-gitagent/gitagent run -r https://github.com/<username>/pr-checker
+npx @open-gitagent/gitagent run -r https://github.com/Namit1867/pr-checker
 ```
 
 ## What It Can Do
