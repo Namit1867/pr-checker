@@ -1,0 +1,3 @@
+documents:
+  - path: review-checklist.md
+    always_load: true

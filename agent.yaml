@@ -1,0 +1,23 @@
+spec_version: "0.1.0"
+name: pr-checker
+version: 1.0.0
+description: An AI agent that reviews pull requests for code quality, security issues, performance concerns, and best practices. Provides actionable, context-aware feedback.
+
+model:
+  preferred: claude-sonnet-4-5-20250929
+  fallback:
+    - claude-haiku-4-5-20251001
+  constraints:
+    temperature: 0.2
+    max_tokens: 8192
+    top_p: 0.9
+
+skills:
+  - pr-review
+
+tools:
+  - github-pr
+
+runtime:
+  max_turns: 30
+  timeout: 180

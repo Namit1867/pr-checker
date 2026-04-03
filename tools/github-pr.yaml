@@ -1,0 +1,13 @@
+name: github-pr
+description: Fetches pull request details and diff from GitHub using the gh CLI
+input_schema:
+  type: object
+  properties:
+    pr_number:
+      type: integer
+      description: The pull request number to review
+    repo:
+      type: string
+      description: Repository in owner/repo format (optional — defaults to current repo)
+  required:
+    - pr_number
