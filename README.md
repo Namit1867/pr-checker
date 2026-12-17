@@ -46,3 +46,5 @@ pr-checker/
 ## Built with
 
 [gitagent](https://github.com/open-gitagent/gitagent) — a git-native, framework-agnostic open standard for AI agents.
+
+Checked by a Helix test run.
